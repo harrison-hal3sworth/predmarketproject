@@ -12,6 +12,8 @@ Findings, tests and caveats are in `analysis/models_complete.ipynb` (summary at 
 Two exploratory follow-ups, specified before running, extend the original questions:
 price leadership between the venues (section 8) and a multiple-testing-corrected
 search for the least efficient types of game (section 9).
+Section 10 reruns the bet365-based results of sections 7–9 under every de-vig method and
+checks the main results with two-way (date × team) clustered standard errors.
 
 ## Repository layout
 
